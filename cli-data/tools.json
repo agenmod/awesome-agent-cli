@@ -943,6 +943,28 @@
       "tags": ["open-source", "cross-platform", "mcp", "skills"]
     },
     {
+      "name": "agenttrace",
+      "id": "agenttrace",
+      "category": "agent-infra",
+      "description": "本地 AI coding-agent 会话观测 CLI/TUI，支持 Kimi/Codex/Claude/Gemini 等日志，输出 JSON/HTML 报告",
+      "install": "brew install luoyuctl/tap/agenttrace",
+      "repo": "https://github.com/luoyuctl/agenttrace",
+      "website": "https://luoyuctl.github.io/agenttrace/",
+      "hasSkills": false,
+      "hasMCP": false,
+      "hasJSON": true,
+      "hasNonInteractive": true,
+      "hasDryRun": false,
+      "score": {
+        "aiDesign": 4,
+        "structuredOutput": 5,
+        "selfDiscovery": 4,
+        "preview": 4,
+        "contextSize": 3
+      },
+      "tags": ["open-source", "observability", "coding-agents"]
+    },
+    {
       "name": "agent-browser",
       "id": "agent-browser",
       "category": "agent-infra",
