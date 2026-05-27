@@ -833,6 +833,28 @@
       "tags": ["official", "ai", "coding", "mcp"]
     },
     {
+      "name": "codex-profile",
+      "id": "codex-profile",
+      "category": "dev",
+      "description": "Codex CLI/Desktop 账号与本地状态切换工具，使用隔离 CODEX_HOME profiles 避免手动复制 auth.json",
+      "install": "npm install -g codex-profile",
+      "repo": "https://github.com/Ducksss/codex-profiles",
+      "website": "https://github.com/Ducksss/codex-profiles",
+      "hasSkills": false,
+      "hasMCP": false,
+      "hasJSON": true,
+      "hasNonInteractive": true,
+      "hasDryRun": false,
+      "score": {
+        "aiDesign": 3,
+        "structuredOutput": 4,
+        "selfDiscovery": 4,
+        "preview": 3,
+        "contextSize": 4
+      },
+      "tags": ["open-source", "codex", "profile", "cli"]
+    },
+    {
       "name": "OpenCLI",
       "id": "opencli",
       "category": "agent-infra",
